@@ -1,0 +1,13 @@
+node_modules
+package.json
+*.swp
+*.swn
+*.swo
+*.swm
+
+package-lock.json
+yarn.lock
+tsconfig.json
+tsconfig.node.json
+vite.config.ts
+tsconfig.build.json
